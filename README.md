@@ -112,8 +112,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 2. Trả lời sếp (3 dòng)
 
-<!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
-
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 (Độ phẳng đường giữ chân sau D30) hiện đang giảm 35,0% ở Đợt 3 (từ 20% ở W4 xuống 13% ở W6), báo màu ĐỎ.
+- Luật chạy đầu tiên: Luật 3 ⏹ (chi phí AI nhóm miễn phí), vì Khối 2 có 9.000 người dùng miễn phí đốt 22,5 triệu tiền AI trên 60,39 triệu doanh thu (O2 = 37,3% > 21%) trong suốt tháng đầu.
+- Tôi sẽ KHÔNG: Không giữ nguyên gói miễn phí không giới hạn thời lượng và không đổ thêm ngân sách quảng cáo kéo người mới trong khi Đợt 3 đang rơi 35,0% sau D30.
