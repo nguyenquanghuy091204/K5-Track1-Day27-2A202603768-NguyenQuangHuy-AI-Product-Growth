@@ -34,7 +34,7 @@ Cách làm: [docs/06](../docs/06-tram-4-luat.md). Khuôn: **NẾU** chỉ số v
 - NẾU: O1 < 5% (tỷ lệ dùng thử chuyển sang trả tiền trong 30 ngày xuống dưới 5%)
 - TRONG: 2 tuần liên tiếp
 - VÀ: có ≥ 500 tài khoản mới đăng ký mỗi tuần kèm Paid CAC của kênh vượt 420.000đ
-- THÌ: Tạm dừng mở rộng các chiến dịch quảng cáo có Paid CAC > 420.000đ trong 2 tuần; gắn 1 câu trắc nghiệm nhanh khi người dùng đóng màn hình nâng cấp (paywall) và gọi phỏng vấn 5 người dùng miễn phí đã chạm trần 3 cuộc họp nhưng chưa mua.
+- THÌ: Tạm dừng mở rộng các chiến dịch quảng cáo có Paid CAC > 420.000đ trong 2 tuần; gắn 1 câu trắc nghiệm nhanh khi người dùng đóng màn hình nâng cấp (paywall) và gọi phỏng vấn 5 người dùng miễn phí đã chạm trần hạn mức gói miễn phí nhưng chưa mua.
 - KHÔNG THÌ: Không giảm giá 50% hoặc tung mã khuyến mãi 0đ để ép tỷ lệ chuyển đổi tăng giả tạo trên báo cáo.
 
 ## Luật 5 · O3
